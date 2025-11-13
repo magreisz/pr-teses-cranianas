@@ -1,0 +1,112 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    color: #333;
+}
+
+p {
+    color: #666;
+
+}
+button {
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+  
+
+#cab_esquerda,  #cab_centro, #cab_direita {
+    border: 1px solid black;
+    height: 115px;
+}
+
+#logoFatec, #logoCPS {
+    max-width: 150px;
+    max-height: 100px;
+    width: auto;
+    height: auto;
+    margin: 5px;
+}
+
+#corpo_btn {
+    border: 2px solid darkblue;
+/*    
+    height: 420px;
+*/    
+    margin: 5px;
+    height: 10vh;
+}
+
+#corpo {
+    padding-top: 10vh;
+}
+
+#btn_livros, #btn_editoras, #btn_autores, #btn_usuarios, #btn_configuracoes {
+    margin: 10px 1px 1px 30px;
+}
+
+#cards {
+    margin: 0.5%;
+    border: 2px solid brown;
+
+    height: 56%;
+}
+
+#borda_cards {
+    margin: 0.5%;
+}
+
+header {
+    text-align: center;
+    margin: 0.5%;
+	height: 17%;
+}
+
+footer {
+    text-align: center;
+}
+.menuPrincipal ul li {
+    display: inline;
+    padding-left: 22px;
+    text-align: center;
+}
+
+.menuPrincipal ul li a {
+    color: blue;
+}
+
+.menuPrincipal ul li a:hover {
+    color: red;
+    font-size: 18px;
+}
+
+.menuPrincipal {
+
+    font-size: 18px;
+    padding-left: 5px;
+
+    transition: 0.2s;
+}
+
+#menu_horizontal {
+
+    height: 5%;
+    border: 1px solid black;
+    margin: 0.5%;
+
+}
+

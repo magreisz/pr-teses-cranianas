@@ -1,0 +1,42 @@
+[
+  {
+    "imo_codigo": 1001,
+    "imo_tipo": "Apartamento",
+    "imo_cidade": "São Paulo",
+    "imo_area": 85,
+    "imo_comodos": 5,
+    "crt_codigo": 101
+  },
+  {
+    "imo_codigo": 1002,
+    "imo_tipo": "Casa",
+    "imo_cidade": "Campinas",
+    "imo_area": 150,
+    "imo_comodos": 7,
+    "crt_codigo": 102
+  },
+  {
+    "imo_codigo": 1003,
+    "imo_tipo": "Sítio",
+    "imo_cidade": "Franca",
+    "imo_area": 5000,
+    "imo_comodos": 10,
+    "crt_codigo": 101
+  },
+  {
+    "imo_codigo": 1004,
+    "imo_tipo": "Casa (Térrea)",
+    "imo_cidade": "Ribeirão Preto",
+    "imo_area": 120,
+    "imo_comodos": 6,
+    "crt_codigo": 103
+  },
+  {
+    "imo_codigo": 1005,
+    "imo_tipo": "Apartamento",
+    "imo_cidade": "São Paulo",
+    "imo_area": 60,
+    "imo_comodos": 4,
+    "crt_codigo": 102
+  }
+]

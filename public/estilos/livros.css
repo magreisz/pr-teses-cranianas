@@ -1,0 +1,85 @@
+/* estilos/livros.css */
+
+#geral {
+  width: 90%;
+  margin: auto;
+}
+
+legend {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+}
+
+footer {
+  margin: 15px 0px 15px 0px;
+  text-align: center;
+  font-size: 14px;
+  color: blue;
+  border: 1px solid gray;
+}   
+
+#corpo_rel {
+  margin-top: 20px;
+
+}
+
+#tabela {
+  width: 100%;
+  border: 1px solid black;
+  text-align: center;
+}
+
+#tabela th,
+#tabela td {
+  padding: 8px;
+  border: 1px solid black;
+}
+
+#cabecalho_rel {
+  background-color: lightgray;
+}
+
+#codigo {
+  width: 5%;
+}
+
+#a-i {
+  width: 2%;
+}
+
+#titulo {
+  width: 30%;
+}
+
+#edicao {
+  width: 7%;
+}
+
+#isbn {
+  width: 15%;
+}
+
+#ano {
+  width: 5%;
+}
+
+#autor {
+  width: 20%;
+}
+
+#editora {
+  width: 30%;
+}
+
+#editar {
+  width: 5%;
+}
+
+#ativar {
+  width: 5%;
+}
+
+#novo {
+  width: 10%;
+}

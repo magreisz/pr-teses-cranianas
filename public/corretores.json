@@ -1,0 +1,20 @@
+[
+  {
+    "crt_codigo": 101,
+    "crt_nome": "Carlos Alberto Souza",
+    "crt_telefone": "(11) 98877-6655",
+    "crt_crea": "123456-F"
+  },
+  {
+    "crt_codigo": 102,
+    "crt_nome": "Maria Fernanda Lima",
+    "crt_telefone": "(16) 99122-3344",
+    "crt_crea": "654321-F"
+  },
+  {
+    "crt_codigo": 103,
+    "crt_nome": "Ricardo Alves",
+    "crt_telefone": "(19) 98765-4321",
+    "crt_crea": "987001-F"
+  }
+]

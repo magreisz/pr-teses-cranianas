@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <!-- Meta tags Obrigatórias -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" media="screen" href="/estilos/livros.css" />  
+    <title><%= title %></title>
+
+
+ 
+  </head> 
+  <body>
+
+    <div id=geral>
+      <section id="corpo_rel">
+          <legend> Registros de Livros Cadastrados </legend>
+          <table id="tabela" class="table-striped">
+            <thead id="cabecalho_rel">
+              <tr>
+                <th id="codigo"> Código </th>
+                <th id="a-i"> A/I </th>
+                <th id="titulo"> Título do Livro </th>
+                <th id="edicao"> Edição </th>
+                <th id="isbn"> ISBN </th>
+                <th id="ano"> Ano </th>
+                <th id="autor"> Autor </th>
+                <th id="editora"> Editora </th>                  
+                <th> </th>
+                <th id="novo"> <a class="btn btn-sucess btn-block" href="#">Novo Livro</a> </th>
+              </tr>
+            </thead>
+
+            <tbody id="corpo_rel">
+              <% for(i=0; i<obj_livros.length; i++) {%>
+                <tr>
+                  <td id="codigo"> <%= obj_livros[i].liv_codigo %> </td>
+                  <td id="a-i"> <%= obj_livros[i].liv_ativoinativo %></td>
+                  <td id="titulo"> <%= obj_livros[i].liv_titulo %> </td>
+                  <td id="edicao"> <%= obj_livros[i].liv_edicao %> </td>
+                  <td id="isbn"> <%= obj_livros[i].liv_isbn %> </td>
+                  <td id="ano"> <%= obj_livros[i].liv_ano %> </td>
+                  <td id="autor"> <%= obj_livros[i].aut_apelido %> </td>
+                  <td id="editora"> <%= obj_livros[i].edt_nome %> </td>
+
+                  <td id="editar"> <a class="btn btn-primary btn-block" href=<%="#" + obj_livros[i].liv_codigo %>> Editar </a></td>
+                  <td id="ativar"> <a class="btn btn-danger btn-block" href=<%="/livros/ativoInativo/" + obj_livros[i].liv_codigo %>> Ativo/Inativo </a></td>
+                </tr>
+              <% } %>
+            </tbody>
+          </table>
+      </section>
+
+      <footer>
+      
+        &#169; 2025 - Fatec Franca-SP - Programação Script - NodeJS e ExpressJS.
+
+      </footer>
+
+      <!-- JavaScript (Opcional) -->
+      <!-- jQuery primeiro, depois Popper.js, depois Bootstrap JS -->
+      <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
+      <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+
+      <script type="text/javascript" src="/js/script.js"></script>
+    </div>    <!-- tag div geral    -->
+
+  </body>
+</html>
+
+

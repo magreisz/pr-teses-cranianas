@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <!-- Meta tags Obrigatórias -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" media="screen" href="/estilos/estilos.css" />
+
+    <title><%= title %></title>
+  </head> 
+  <body>
+    <header>
+      <div class="form-row">
+        <div class="col-md-2 offset-md-0" id="cab_esquerda">
+          <figure>
+            <img id="logoFatec" src="./imagens/LogoFatec.jpg" alt="Logo Fatec">
+          </figure>
+        </div>
+
+        <div class="col-md-8 offset-md-0" id="cab_centro">
+          <p></p>
+          <p> <h1 style="color:deeppink;"> <%= cabecalho %> </h1> </p>
+        </div>
+
+        <div class="col-md-2 offset-md-0" id="cab_direita">
+          <figure>
+            <img id="logoCPS" src="./imagens/LogoCPS.jpeg" alt="Logo CPS">
+          </figure>
+        </div>
+      </div>
+    </header>
+
+<!--
+    final cabeçalho da página
+-->
+
+    <div id='menu'>
+      <nav class='menuPrincipal'>
+        <ul>
+          <li><a href="/login">Login</a></li>
+          <li><a href="/livros/listar">Livros</a></li>
+          <li><a href="#">Editoras</a></li>
+          <li><a href="#">Autores</a></li>
+          <li><a href="#">Usuarios</a></li>
+          <li><a href="#">Configurações</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div id="corpo_btn">
+
+      <div class="form-row" style="margin-left: 22px;">
+        <div class="col-md-2" id="btn_livros">
+            <a class="btn btn-warning btn-block " href="/livros/listar">Livros</a>
+
+          <!-- <button type="button" class="btn btn-primary btn-block">Livros</button> -->
+            <!-- <a class="btn btn-warning " href="/livros/listar"> Livros </a> -->
+        </div>
+
+        <div class="col-md-2" id="btn_editoras">
+          <button type="button" onclick="" class="btn btn-success btn-block">Editoras</button>
+        </div>
+
+        <div class="col-md-2" id="btn_autores">
+          <button type="button" onclick="" class="btn btn-warning btn-block">Autores</button>
+        </div>
+
+        <div class="col-md-2" id="btn_usuarios">
+          <button type="button" onclick="" class="btn btn-light btn-block">Usuarios</button>
+        </div>
+
+        <div class="col-md-2" id="btn_configuracoes">
+          <button type="button" onclick="" class="btn btn-info btn-block">Configuracoes</button>
+        </div>
+
+      </div>
+    </div>
+
+
+
+    <section>
+      <div id="corpo">
+        <div class="form-row">
+          <div class="col-md-2 offset-md-2" id="btn_data">
+            <button type="button" onclick="fdata()" class="btn btn-success btn-block">Data</button>
+            <p id="data">Data Atual</p>            
+          </div>
+
+          <div class="col-md-2 offset-md-3" id="btn_hora">
+            <button type="button" onclick="fhora()" class="btn btn-warning btn-block">Hora</button>
+            <p id="hora">Hora Certa</p>            
+          </div>
+        </div>
+        <br>
+      </div>
+    </section> 
+
+    <footer>
+      &#169; 2025 - Fatec Franca-SP - Programação Web-II - NodeJS e ExpressJS.
+    </footer>
+
+    <!-- JavaScript (Opcional) -->
+    <!-- jQuery primeiro, depois Popper.js, depois Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+
+    <script type="text/javascript" src="/js/script.js"></script>
+  </body>
+</html>

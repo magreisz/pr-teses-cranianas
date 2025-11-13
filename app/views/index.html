@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Página Inicial</title>
+
+  <!-- <link rel="stylesheet" href="./styles/styles.css"> -->
+  <!-- <link rel="stylesheet" type="text/css" href="./style.css" /> -->
+  <link rel="stylesheet" type="text/css" media="screen" href="/estilos/estilos.css" />  
+
+</head>
+<body>
+  <h1>Bem-vindo!</h1>
+  <p>Este é o arquivo index.html.</p>
+  <button onclick="carregarDados()">Carregar Dados JSON</button>
+  <div id="dados"></div>
+
+  <script>
+    async function carregarDados() {
+      const response = await fetch('/api/dados');
+      const dados = await response.json();
+      document.getElementById('dados').innerHTML = `
+        <p>Mensagem: ${dados.mensagem}</p>
+        <p>Valor: ${dados.valor}</p>
+        <p>Lista: ${dados.lista.join(', ')}</p>
+      `;
+    }
+  </script>
+</body>
+</html>
+
